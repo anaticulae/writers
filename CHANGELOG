@@ -1,6 +1,23 @@
 # CHANGELOG
 
 
+## v1.7.1 (2026-08-05)
+
+### Chores
+
+- **make**: Do not release twice
+  ([`8633de6`](https://github.com/anaticulae/writers/commit/8633de6c08fb70fbbba8d0a9671c6f3ae7e4a720))
+
+- **make**: Format file
+  ([`af26639`](https://github.com/anaticulae/writers/commit/af26639edfda53d5326bf1202fc9945c90e74b14))
+
+- **pyproject**: Release on every commit
+  ([`ffdd239`](https://github.com/anaticulae/writers/commit/ffdd239830ab8521b9c05cf31991ce6851b8b1be))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`9eb22c1`](https://github.com/anaticulae/writers/commit/9eb22c1793b15999ad655ea0971dbe39ee83aeb9))
+
+
 ## v1.7.0 (2026-06-11)
 
 ### Bug Fixes
