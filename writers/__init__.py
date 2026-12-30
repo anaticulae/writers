@@ -33,15 +33,15 @@ def root():
     return current
 
 
-def static():
-    result = utilo.join(root(), 'static')
+def source():
+    result = utilo.join(root(), '../writers_content')
     result = os.path.normpath(result)
     assert utilo.exists(result), str(result)
     return result
 
 
 def build():
-    result = utilo.join(root(), 'build')
+    result = utilo.join(root(), 'written')
     result = os.path.normpath(result)
     return result
 

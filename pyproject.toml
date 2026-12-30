@@ -83,7 +83,7 @@ where = [
 ]
 include = [
     "writers",
-    "writers.static",
+    "writers.written",
 ]
 exclude = [
     "tests/*",
