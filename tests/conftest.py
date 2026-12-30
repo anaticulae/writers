@@ -14,7 +14,7 @@ import utilo
 from utilotest import mp  # pylint:disable=W0611
 from utilotest import td  # pylint:disable=W0611
 
-import writers.generator
+import writers.dev.generator
 import writers.web
 
 pytest_plugins = ['pytester', 'xdist']  # pylint: disable=invalid-name
@@ -26,7 +26,7 @@ def pytest_sessionstart():
         return
     build = writers.build()
     os.makedirs(build, exist_ok=True)
-    returncode = writers.generator.generate(path=build)
+    returncode = writers.dev.generator.generate(path=build)
     assert returncode == utilo.SUCCESS
 
 
@@ -39,7 +39,7 @@ def app(td):  # pylint:disable=W0621
     """Create and configure a new app instance for each test."""
     assert utilo.exists(writers.build()), MSG
     root = td.tmpdir
-    assert writers.generator.generate(path=root) == utilo.SUCCESS
+    assert writers.dev.generator.generate(path=root) == utilo.SUCCESS
     application = writers.web.create(path=root)
     yield application
 

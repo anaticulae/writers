@@ -12,7 +12,7 @@ import os
 
 import utilo
 
-from writers.generator import generate
+from writers.dev.generator import generate
 from writers.verify import FileNotExists
 from writers.verify import HashNotExists
 from writers.verify import ReferenceException

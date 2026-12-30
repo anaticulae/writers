@@ -13,7 +13,7 @@ import pytest
 import utilo
 import utilotest
 
-import writers.generator
+import writers.dev.generator
 
 
 @utilotest.longrun
@@ -23,7 +23,7 @@ def test_generator_generate(show, td, mp):
 
     with mp.context() as context:
         context.setattr(webbrowser, 'open', lambda x: x)
-        writers.generator.generate(path=root, show=show)
+        writers.dev.generator.generate(path=root, show=show)
 
     index = utilo.join(root, 'index.html')
     assert utilo.exists(index), str(index)

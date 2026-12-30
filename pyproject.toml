@@ -37,7 +37,7 @@ Homepage = "https://github.com/anaticulae/writers"
 Repository = "https://github.com/anaticulae/writers"
 
 [project.scripts]
-writers = "writers.cli:main"
+writers = "writers.dev.cli:main"
 
 [build-system]
 requires = [
@@ -87,4 +87,5 @@ include = [
 ]
 exclude = [
     "tests/*",
+    "writers.dev",
 ]
