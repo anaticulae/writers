@@ -10,6 +10,8 @@
 import importlib.metadata
 import os
 
+import utilo
+
 from writers.generator import generate
 from writers.verify import FileNotExists
 from writers.verify import HashNotExists
@@ -19,7 +21,7 @@ from writers.verify import solve
 from writers.verify import validate
 from writers.verify import validate_template
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__)))
+ROOT = os.path.abspath(utilo.join(os.path.dirname(__file__)))
 PROCESS = 'writers'
 __version__ = importlib.metadata.version(PROCESS)
 
@@ -32,18 +34,18 @@ def root():
 
 
 def static():
-    result = os.path.join(root(), 'static')
+    result = utilo.join(root(), 'static')
     result = os.path.normpath(result)
-    assert os.path.exists(result), str(result)
+    assert utilo.exists(result), str(result)
     return result
 
 
 def build():
-    result = os.path.join(root(), 'build')
+    result = utilo.join(root(), 'build')
     result = os.path.normpath(result)
     return result
 
 
 def html():
-    result = os.path.join(build(), 'index.html')
+    result = utilo.join(build(), 'index.html')
     return str(result)

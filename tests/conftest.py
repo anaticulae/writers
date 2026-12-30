@@ -22,7 +22,7 @@ pytest_plugins = ['pytester', 'xdist']  # pylint: disable=invalid-name
 
 @pytest.mark.usefixtures('session')
 def pytest_sessionstart():
-    if os.path.exists(writers.html()):
+    if utilo.exists(writers.html()):
         return
     build = writers.build()
     os.makedirs(build, exist_ok=True)
@@ -37,7 +37,7 @@ MSG = (f'could not locate: {writers.build()}\n'
 @pytest.fixture
 def app(td):  # pylint:disable=W0621
     """Create and configure a new app instance for each test."""
-    assert os.path.exists(writers.build()), MSG
+    assert utilo.exists(writers.build()), MSG
     root = td.tmpdir
     assert writers.generator.generate(path=root) == utilo.SUCCESS
     application = writers.web.create(path=root)

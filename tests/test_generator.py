@@ -7,10 +7,10 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-import os
 import webbrowser
 
 import pytest
+import utilo
 import utilotest
 
 import writers.generator
@@ -25,5 +25,5 @@ def test_generator_generate(show, td, mp):
         context.setattr(webbrowser, 'open', lambda x: x)
         writers.generator.generate(path=root, show=show)
 
-    index = os.path.join(root, 'index.html')
-    assert os.path.exists(index), str(index)
+    index = utilo.join(root, 'index.html')
+    assert utilo.exists(index), str(index)

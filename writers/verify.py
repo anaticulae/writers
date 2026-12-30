@@ -7,8 +7,6 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-import os
-
 import utilo
 
 import writers
@@ -37,15 +35,15 @@ def validate(reference: str):
         HashNotExists: reference after # does not exists
     """
     source = writers.build()
-    assert os.path.exists(source), f'{source} run `writers --build`'
+    assert utilo.exists(source), f'{source} run `writers --build`'
     reference = solve(reference)
     try:
         _path, _ref = reference.split('#')
         _ref = f'#{_ref}'
     except ValueError:
         _path, _ref = reference, ''
-    path = os.path.join(source, _path)
-    if not os.path.exists(path):
+    path = utilo.join(source, _path)
+    if not utilo.exists(path):
         raise FileNotExists(path)
     content = utilo.file_read(path)
     if _ref not in content:
