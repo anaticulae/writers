@@ -7,7 +7,7 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-FROM ghcr.io/anaticulae/baw:ac7e4f5
+FROM ghcr.io/anaticulae/baw:v1.91.3
 
 WORKDIR /var/install
 
@@ -22,6 +22,6 @@ COPY . /var/install
 
 RUN pip install .
 
-WORKDIR /var/workdir
+WORKDIR /workspace
 
 ENTRYPOINT ["sh", "-c"]

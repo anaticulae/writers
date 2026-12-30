@@ -7,8 +7,6 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-import os
-
 import flask
 import jinja2
 import utilo
@@ -31,7 +29,7 @@ def show_welcome(page):
 def create(path: str = None) -> flask.Flask:
     # Flask determines template- and static-folder automatically.
     templates = writers.build() if path is None else path
-    static = os.path.join(templates, '_static')
+    static = utilo.join(templates, '_static')
     utilo.log(f'template folder: {writers.build()}')
     result = flask.Flask(
         __name__,

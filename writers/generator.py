@@ -35,7 +35,7 @@ def generate(
         Returncode of Sphinx generation process.
     """
     utilo.log('generate docs')
-    assert path is None or os.path.exists(path), str(path)
+    assert path is None or utilo.exists(path), str(path)
 
     source = writers.static()
 
@@ -60,8 +60,8 @@ def generate(
     if show:
         html = writers.html()
         if path is None:
-            html = os.path.join(path, 'index.html')
-        assert os.path.exists(html), html
+            html = utilo.join(path, 'index.html')
+        assert utilo.exists(html), html
         webbrowser.open(html)
     return utilo.SUCCESS
 
