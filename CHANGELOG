@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.7.4 (2026-12-30)
+
+### Chores
+
+- **github**: Fix yaml syntax
+  ([`a38c615`](https://github.com/anaticulae/writers/commit/a38c615094d96fb9fde8a983c7b558f7a00511eb))
+
+
 ## v1.7.3 (2026-12-30)
 
 ### Chores

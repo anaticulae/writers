@@ -1,6 +1,6 @@
 [project]
 name = "writers"
-version = "1.7.3"
+version = "1.7.4"
 description = ""
 requires-python = ">=3.12"
 authors = [
