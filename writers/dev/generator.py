@@ -37,7 +37,7 @@ def generate(
     utilo.log('generate docs')
     assert path is None or utilo.exists(path), str(path)
 
-    source = writers.static()
+    source = writers.source()
 
     build = writers.build() if path is None else path
     if path is None:

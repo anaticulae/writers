@@ -7,7 +7,7 @@
 # be prosecuted under federal law. Its content is company confidential.
 # =============================================================================
 
-import writers.cli
+import writers.dev.cli
 
 if __name__ == "__main__":
-    writers.cli.main()
+    writers.dev.cli.main()

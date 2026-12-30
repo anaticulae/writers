@@ -33,6 +33,11 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install build
+      - name: Install generator
+        run: |
+          python -m pip install --upgrade baw
+      - name: Generate docs
+          python -m baw test generate
       - name: Build package
         run: python -m build
       - name: Publish package to PyPI

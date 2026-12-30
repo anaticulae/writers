@@ -11,7 +11,7 @@ import utilo
 import utilo.cli
 
 import writers
-import writers.generator
+import writers.dev.generator
 import writers.web
 
 
@@ -21,7 +21,7 @@ def main():
     args = utilo.parse(parser)
     verbose = args['verbose'] is not None
     if args['build'] or args['run']:
-        if writers.generator.generate(
+        if writers.dev.generator.generate(
                 dirty=args['dirty'],
                 verbose=verbose,
         ):
@@ -30,7 +30,7 @@ def main():
         if writers.web.run():
             return utilo.FAILURE
     if args['show']:
-        if writers.generator.open_generated():
+        if writers.dev.generator.open_generated():
             return utilo.FAILURE
     return utilo.SUCCESS
 

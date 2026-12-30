@@ -12,14 +12,14 @@ import http
 import utilotest
 
 import writers
-import writers.cli
+import writers.dev.cli
 
 
 def run_writers(cmd: str, mp) -> int:
     returncode = utilotest.run_command(
         cmd,
         writers.PROCESS,
-        writers.cli.main,
+        writers.dev.cli.main,
         expect=True,
         mp=mp,
     )
