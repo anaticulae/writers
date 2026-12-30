@@ -13,7 +13,8 @@ WORKDIR /var/install
 
 RUN pip install --upgrade pip
 
-COPY pyproject.toml .
+COPY pyproject.toml README MANIFEST.in ./
+COPY writers ./writers
 
 RUN pip install .[dev]
 RUN pip install .

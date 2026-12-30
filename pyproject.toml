@@ -19,9 +19,6 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
 ]
 license = "MIT"
-license-files = [
-    "LICENSE",
-]
 
 [project.readme]
 file = "README"
@@ -80,9 +77,13 @@ where = [
     ".",
 ]
 include = [
-    "writers",
-    "writers.static",
+    "writers*",
 ]
 exclude = [
     "tests/*",
+]
+
+[tool.setuptools.package-data]
+writers = [
+    "static/**/*",
 ]
