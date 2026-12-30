@@ -1,6 +1,31 @@
 # CHANGELOG
 
 
+## v1.7.3 (2026-12-30)
+
+### Chores
+
+- **license**: Add missing file
+  ([`42adf5e`](https://github.com/anaticulae/writers/commit/42adf5eb8ea734f649058bf2f1e0cf2e201a7451))
+
+- **pypi**: Add generator step
+  ([`c5e16a3`](https://github.com/anaticulae/writers/commit/c5e16a325b92977ded46befea4ccd0ce8977f976))
+
+- **pyproject**: Do not generate docu while installing
+  ([`37cdda7`](https://github.com/anaticulae/writers/commit/37cdda71e337ef68ae5217d4ea6e115386f238e7))
+
+- **pyproject**: Release on every commit
+  ([`ac1c348`](https://github.com/anaticulae/writers/commit/ac1c3483c9639a5e8311009b602533d05fdefa6f))
+
+### Refactoring
+
+- **cli**: Do not deliver generator cli
+  ([`902e195`](https://github.com/anaticulae/writers/commit/902e195fae4d3912e2fa9606c4bd5b6dc0cc6b12))
+
+- **content**: Move to separate package
+  ([`9c291e4`](https://github.com/anaticulae/writers/commit/9c291e4c6cedc7e56d00c14a357302617a1a51d0))
+
+
 ## v1.7.2 (2026-12-30)
 
 ### Chores
