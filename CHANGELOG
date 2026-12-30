@@ -1,6 +1,33 @@
 # CHANGELOG
 
 
+## v1.7.2 (2026-12-30)
+
+### Chores
+
+- **docker**: Upgrade docker base images
+  ([`b509bf7`](https://github.com/anaticulae/writers/commit/b509bf7ba82456121afb4bf3e267b43158716727))
+
+- **github**: Improve recipe
+  ([`2494fa1`](https://github.com/anaticulae/writers/commit/2494fa1d27dd1a26e0e69dcb6bae6c87bf35194b))
+
+- **make**: Adjust workspace
+  ([`355feba`](https://github.com/anaticulae/writers/commit/355feba0252115352c762d65bdf24ddd707349ce))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`f127ca0`](https://github.com/anaticulae/writers/commit/f127ca0896a4eff3a7d7cacde21a0cd1c81dd29e))
+
+### Code Style
+
+- **make**: Format code
+  ([`1d9afd1`](https://github.com/anaticulae/writers/commit/1d9afd14ffd83d369422cc899bbb07e542304cf6))
+
+### Refactoring
+
+- **replace**: Replace with utilo code
+  ([`694f243`](https://github.com/anaticulae/writers/commit/694f2433e38b6841dbcdc3205485183cfa264bd4))
+
+
 ## v1.7.1 (2026-08-05)
 
 ### Chores
