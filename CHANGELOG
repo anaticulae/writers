@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.7.5 (2026-12-31)
+
+### Chores
+
+- **github**: Add missing generator dependencies
+  ([`689676b`](https://github.com/anaticulae/writers/commit/689676bea199eb1c6a79e360c625a9b3757e0e7d))
+
+
 ## v1.7.4 (2026-12-30)
 
 ### Chores
