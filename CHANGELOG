@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v1.7.6 (2026-12-31)
+
+### Bug Fixes
+
+- **writers**: Do not import dev method
+  ([`dee8608`](https://github.com/anaticulae/writers/commit/dee86081ae22641d2f19d503a7cfe7b5eee2a7aa))
+
+
 ## v1.7.5 (2026-12-31)
 
 ### Chores
