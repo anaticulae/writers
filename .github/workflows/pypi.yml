@@ -35,6 +35,8 @@ jobs:
           python -m pip install build
       - name: Install generator
         run: |
+          python -m pip install .
+          python -m pip install .[dev]
           python -m pip install --upgrade baw
       - name: Generate docs
         run: |
